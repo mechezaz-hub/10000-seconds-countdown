@@ -43,7 +43,7 @@ forever(function () {
     myCounter = sevenseg.createCounter(SegmentStyle.Thick, SegmentScale.Full, 6)
     myCounter.setDigitColor(8)
     myCounter.count = 90000
-    for (let index = 0; index < 10000; index++) {
+    for (let index = 0; index < 1000000000000; index++) {
         myCounter.count += -1
         pause(-30)
     }
