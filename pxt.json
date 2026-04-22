@@ -1,5 +1,6 @@
 {
     "name": "10,000 Seconds Countdown",
+    "version": "1.0.0",
     "description": "",
     "dependencies": {
         "device": "*",
