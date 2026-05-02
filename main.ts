@@ -15,6 +15,7 @@ controller.A.onEvent(ControllerButtonEvent.Repeated, function () {
     true
     )
 })
+let myDigit: SevenSegDigit = null
 let myCounter: DigitCounter = null
 let myDart: Dart = null
 let mySprite: Sprite = null
@@ -41,6 +42,7 @@ forever(function () {
         `, SpriteKind.Player, 10, 110)
     myDart.controlWithArrowKeys(true)
     myCounter = sevenseg.createCounter(SegmentStyle.Thick, SegmentScale.Full, 6)
+    myDigit = sevenseg.createDigit(SegmentStyle.Thick, 10000)
     myCounter.setDigitColor(8)
     myCounter.count = 90000
     for (let index = 0; index < 1000000000000; index++) {
